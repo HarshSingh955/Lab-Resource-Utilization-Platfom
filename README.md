@@ -640,5 +640,3 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 *SBMTechService · Lab Resource Utilization Platform*
 
 </div>
-#   L a b - R e s o u r c e - U t i l i z a t i o n - P l a t f o m  
- 
